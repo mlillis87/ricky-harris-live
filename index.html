@@ -1,0 +1,222 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ricky Harris Live</title>
+    <meta name="description"
+          content="Live music for events & venues. Book Ricky Harris." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <a class="brand" href="#top">RICKY HARRIS LIVE</a>
+
+        <nav class="nav">
+          <a href="#videos">Videos</a>
+          <a href="#shows">Shows</a>
+        </nav>
+
+        <a class="btn btn--primary" href="#book">Book Now</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="wrap hero__inner">
+          <p class="eyebrow">ARIZONA • TENNESSEE • ACROSS THE US</p>
+
+          <h1 class="h1">
+            LIVE MUSIC FOR<br />
+            EVENTS & VENUES
+          </h1>
+
+          <p class="lead">
+            Rock, country, and Americana vibes to elevate your private
+            event, wedding, or venue.
+          </p>
+
+          <div class="actions">
+            <a class="btn btn--primary" href="#book">Request a Quote</a>
+            <a class="btn btn--ghost" href="#videos">Watch Videos</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIDEOS (PARCHMENT BAND) -->
+      <section id="videos" class="band band--parch">
+        <div class="wrap">
+          <h2 class="h2">See Ricky in Action</h2>
+
+          <div class="grid">
+            <a class="card" href="#" aria-label="Video 1">
+              <img src="assets/video-1.jpg" alt="" />
+              <span class="card__cap">Live at ____</span>
+            </a>
+            <a class="card" href="#" aria-label="Video 2">
+              <img src="assets/video-2.jpg" alt="" />
+              <span class="card__cap">Private Event ____</span>
+            </a>
+            <a class="card" href="#" aria-label="Video 3">
+              <img src="assets/video-3.jpg" alt="" />
+              <span class="card__cap">Cover Clip ____</span>
+            </a>
+          </div>
+
+          <div class="center">
+            <a class="btn btn--primary" href="#">
+              View More Clips
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOOKING (SLATE BAND) -->
+      <section id="book" class="band band--slate">
+        <div class="wrap two">
+          <div>
+            <h2 class="h2 h2--light">Let’s Talk About Your Event</h2>
+            <p class="p p--light">
+              Tell me the date, location, and what you’re going for.
+              I’ll get back to you fast with availability and pricing.
+            </p>
+
+            <ul class="list">
+              <li>Private parties</li>
+              <li>Weddings</li>
+              <li>Bars & venues</li>
+            </ul>
+          </div>
+
+          <form class="form" method="post" action="#">
+            <div class="form__row">
+              <label>
+                Name
+                <input name="name" autocomplete="name" required />
+              </label>
+
+              <label>
+                Email
+                <input name="email" type="email"
+                       autocomplete="email" required />
+              </label>
+            </div>
+
+            <div class="form__row">
+              <label>
+                Phone
+                <input name="phone" autocomplete="tel" />
+              </label>
+
+              <label>
+                Event Date
+                <input name="date" type="date" />
+              </label>
+            </div>
+
+            <label>
+              Location / Venue
+              <input name="location" />
+            </label>
+
+            <label>
+              Message
+              <textarea name="message" rows="5"></textarea>
+            </label>
+
+            <button class="btn btn--primary btn--full" type="submit">
+              Request a Quote
+            </button>
+
+            <p class="fine">
+              Prefer text? Add your number and I’ll reach out.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <!-- SERVICES (PARCHMENT BAND) -->
+      <section class="band band--parch">
+        <div class="wrap">
+          <div class="services">
+            <div class="service">
+              <h3 class="h3">Private Parties</h3>
+              <p class="p">
+                Backyard, birthdays, anniversaries, company events.
+              </p>
+            </div>
+            <div class="service">
+              <h3 class="h3">Weddings</h3>
+              <p class="p">
+                Ceremony, cocktail hour, reception sets.
+              </p>
+            </div>
+            <div class="service">
+              <h3 class="h3">Venues</h3>
+              <p class="p">
+                Bars, breweries, patios, resorts, festivals.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOWS (SLATE BAND) -->
+      <section id="shows" class="band band--slate">
+        <div class="wrap">
+          <h2 class="h2 h2--light">Upcoming Shows</h2>
+
+          <div class="shows">
+            <div class="show">
+              <div class="show__date">Jan 12</div>
+              <div class="show__meta">
+                <div class="show__title">Venue Name</div>
+                <div class="show__sub">City, ST • 8:00 PM</div>
+              </div>
+              <a class="btn btn--ghost" href="#">Details</a>
+            </div>
+
+            <div class="show">
+              <div class="show__date">Jan 19</div>
+              <div class="show__meta">
+                <div class="show__title">Venue Name</div>
+                <div class="show__sub">City, ST • 7:30 PM</div>
+              </div>
+              <a class="btn btn--ghost" href="#">Details</a>
+            </div>
+
+            <div class="show">
+              <div class="show__date">Feb 02</div>
+              <div class="show__meta">
+                <div class="show__title">Private Event</div>
+                <div class="show__sub">By invitation</div>
+              </div>
+              <a class="btn btn--ghost" href="#">Contact</a>
+            </div>
+          </div>
+
+          <div class="center">
+            <a class="btn btn--primary" href="#book">Book Ricky</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="wrap footer__inner">
+          <span>© <span id="y"></span> Ricky Harris Live</span>
+          <span class="sep">•</span>
+          <a href="#book">Booking</a>
+          <span class="sep">•</span>
+          <a href="#videos">Videos</a>
+        </div>
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
